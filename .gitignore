@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local settings (keep secrets out of git)
+appsettings.Development.json
+# Uncomment if your real secrets live here
+# appsettings.json
+
+# Rider/VS Code
+.idea/
+.vscode/
+
+

@@ -1,0 +1,40 @@
+###
+# Müşteri Bakiye API Test Dosyası
+# Proje Amacı: Seçilen müşterinin maksimum borç bakiyesine ulaştığı tarihi tespit etmek
+###
+
+@host = https://localhost:7038
+@hostHttp = http://localhost:5038
+
+### Health Check
+GET {{host}}/health
+
+### API Bilgileri
+GET {{host}}/api/info
+
+### Oracle Bağlantı Testi
+GET {{host}}/api/musteri/test-connection
+
+### Tüm Müşteriler
+GET {{host}}/api/musteri
+
+### Belirli Müşterinin Maksimum Borç Analizi (Ana Amaç)
+GET {{host}}/api/musteri/127269/maks-borc
+
+### Maksimum Borç Basit Format
+GET {{host}}/api/musteri/127269/maks-borc-basit
+
+### Detaylı Maksimum Borç Analizi
+GET {{host}}/api/musteri/127269/maks-borc-detayli
+
+### Müşteri Fatura Listesi
+GET {{host}}/api/musteri/127269/faturalar
+
+### Borç Seyri (Görselleştirme için)
+GET {{host}}/api/musteri/127269/borc-seyri
+
+### Müşteri Özet Bilgileri
+GET {{host}}/api/musteri/127269/ozet
+
+### Test Müşterisi - Yok
+GET {{host}}/api/musteri/999999/maks-borc
